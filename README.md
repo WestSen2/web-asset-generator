@@ -42,7 +42,7 @@ Keep `skills/web-asset-generator/` in this plugin or copy it into a project-owne
 export KIMI_SKILL_DIR="/absolute/path/to/web-asset-generator"
 ```
 
-This portable route does not depend on a global install path. If your Kimi project is configured to discover `.kimi/skills/`, you can place the directory at `.kimi/skills/web-asset-generator/`.
+This portable route does not depend on a global install path. For portable user installation, copy the directory to `~/.agents/skills/web-asset-generator/`. For project installation, use `.kimi-code/skills/web-asset-generator/` or `.agents/skills/web-asset-generator/`.
 
 Invoke `/skill:web-asset-generator`, or ask Kimi to generate icons or social sharing images from a local source.
 
