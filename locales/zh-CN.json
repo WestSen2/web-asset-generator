@@ -1,0 +1,16 @@
+{
+  "displayName": "网页资源生成器",
+  "shortDescription": "生成完整的网站图标、PWA 图标和社交分享图片",
+  "longDescription": "根据本地素材生成一致的网页资源包，包括网站图标、PWA 图标和 Open Graph 图片。使用确定性的 Python 工具，验证输出尺寸与格式，并提供 HTML 集成代码。",
+  "developerName": "Web Asset Generator 贡献者；Kimi 移植：WestSen2",
+  "tryPrompts": [
+    "根据这个标志生成完整的网站图标和 PWA 图标资源包。",
+    "为这个网站创建 Open Graph 图片及配套的 HTML 元数据。"
+  ],
+  "skillOverrides": {
+    "web-asset-generator": {
+      "displayName": "网页资源生成器",
+      "description": "生成完整的网站图标、PWA 图标和社交分享图片"
+    }
+  }
+}

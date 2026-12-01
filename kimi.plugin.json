@@ -1,0 +1,38 @@
+{
+  "$schema": "https://catalog.msh.team/misc/kimi.plugin.schema.json",
+  "name": "web-asset-generator",
+  "version": "0.1.0",
+  "description": "Generate deterministic local favicon, PWA icon, social preview, and Open Graph asset packages with HTML integration guidance.",
+  "keywords": [
+    "favicon",
+    "PWA icons",
+    "Open Graph",
+    "web assets",
+    "Pillow"
+  ],
+  "author": "Web Asset Generator Contributors; Kimi port by WestSen2",
+  "license": "MIT",
+  "skillInstructions": "",
+  "interface": {
+    "displayName": "Web Asset Generator",
+    "shortDescription": "Generate complete favicon, PWA, and social image assets",
+    "longDescription": "Create consistent web asset packages from local inputs, including favicons, PWA icons, and Open Graph images. Use deterministic Python tooling, validate output sizes and formats, and provide HTML integration snippets.",
+    "developerName": "Web Asset Generator Contributors; Kimi port by WestSen2",
+    "websiteURL": "https://github.com/alonw0/web-asset-generator/tree/main/skills/web-asset-generator",
+    "iconUrl": "",
+    "category": "DEVELOPER",
+    "defaultLocale": "en-US",
+    "locales": "./locales/",
+    "tryPrompts": [
+      "Generate a complete favicon and PWA icon package from this logo.",
+      "Create an Open Graph image and the matching HTML metadata for this site."
+    ],
+    "skillOverrides": {
+      "web-asset-generator": {
+        "displayName": "Web Asset Generator",
+        "description": "Generate complete favicon, PWA, and social image assets"
+      }
+    }
+  },
+  "skills": "./skills/"
+}
